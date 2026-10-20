@@ -1,0 +1,93 @@
+{
+    "name": "Haylen Runner",
+    "identifier": "com.haylen.runner",
+    "version": "0.0.1",
+    "build": 6,
+    "description": "Open Haylen projects from a link, QR code, local ZIP or folder.",
+    "orientation": "any",
+    "window": {
+        "title": "Haylen Runner",
+        "width": 1100,
+        "height": 760,
+        "statusBar": "light",
+        "resizable": true
+    },
+    "design": {
+        "width": 1280,
+        "height": 820,
+        "scaling": "none"
+    },
+    "ui": {
+        "scaleMode": "physical"
+    },
+    "clearColor": "#FF0D1017",
+    "splash": {
+        "logo": "logo.png",
+        "background": "#FF0D1017"
+    },
+    "plugins": {
+        "dialogs": {
+            "git": "https://github.com/haylen-org/haylen-plugins.git",
+            "ref": "98d304d3d87bff61a68f733be2df76839bbdfe09",
+            "path": "dialogs"
+        },
+        "permissions": {
+            "git": "https://github.com/haylen-org/haylen-plugins.git",
+            "ref": "98d304d3d87bff61a68f733be2df76839bbdfe09",
+            "path": "permissions"
+        },
+        "local-network": {
+            "git": "https://github.com/haylen-org/haylen-plugins.git",
+            "ref": "98d304d3d87bff61a68f733be2df76839bbdfe09",
+            "path": "local-network",
+            "parameters": {
+                "localNetworkUsage": "Haylen Runner opens projects from development servers on your local network."
+            }
+        },
+        "qr-scanner": {
+            "parameters": {
+                "cameraUsage": "Haylen Runner reads the address of an app from a QR code."
+            }
+        },
+        "url-scheme": {
+            "parameters": {
+                "scheme": "haylen-runner"
+            }
+        },
+        "links": {
+            "git": "https://github.com/haylen-org/haylen-plugins.git",
+            "ref": "98d304d3d87bff61a68f733be2df76839bbdfe09",
+            "path": "links"
+        }
+    },
+    "platforms": {
+        "ios": {
+            "infoPlist": {
+                "NSAppTransportSecurity": {
+                    "NSAllowsLocalNetworking": true
+                }
+            }
+        },
+        "catalyst": {
+            "infoPlist": {
+                "NSAppTransportSecurity": {
+                    "NSAllowsLocalNetworking": true
+                }
+            }
+        },
+        "tvos": {
+            "infoPlist": {
+                "NSAppTransportSecurity": {
+                    "NSAllowsLocalNetworking": true
+                }
+            }
+        },
+        "android": {
+            "manifest": {
+                "applicationAttributes": {
+                    "usesCleartextTraffic": "true"
+                }
+            }
+        }
+    }
+}

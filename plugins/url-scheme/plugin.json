@@ -1,0 +1,22 @@
+{
+    "interface": 1,
+    "id": "url-scheme",
+    "name": "URL Scheme",
+    "version": "0.0.1",
+    "description": "Registers the URL scheme of the app on every platform and hands the app the links of that scheme that open it.",
+    "implementations": {"ios": "native", "catalyst": "native", "tvos": "native", "visionos": "native", "macos": "native", "android": "native", "web": "native", "windows": "native", "linux": "native"},
+    "parameters": {
+        "scheme": {"type": "string", "default": "haylen-runner", "description": "The URL scheme of the links that open the app, such as \"haylen-runner://open/url/...\"."}
+    },
+    "contributions": [
+        {
+            "type": "infoPlist",
+            "platforms": ["ios", "catalyst", "tvos", "visionos", "macos"],
+            "values": {"CFBundleURLTypes": [{"CFBundleURLName": "com.haylen.plugins.url-scheme", "CFBundleURLSchemes": ["${scheme}"]}]}
+        },
+        {"type": "gradleModule", "platforms": ["android"], "path": "android"},
+        {"type": "manifestPlaceholder", "platforms": ["android"], "name": "urlScheme", "value": "${scheme}"},
+        {"type": "webModule", "platforms": ["web"], "path": "web/url-scheme.js"},
+        {"type": "urlScheme", "platforms": ["windows", "linux"], "scheme": "${scheme}"}
+    ]
+}
