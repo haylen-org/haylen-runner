@@ -1,0 +1,18 @@
+{
+    "contract": 201,
+    "id": "url-scheme",
+    "name": "URL Scheme",
+    "version": "0.0.1",
+    "description": "Registers the URL scheme of the app on every platform and hands the app the links of that scheme that open it.",
+    "platforms": ["ios", "catalyst", "tvos", "visionos", "macos", "android", "web", "windows", "linux"],
+    "parts": {
+        "lua": {},
+        "web": {"module": "web/url-scheme.js"}
+    },
+    "parameters": {
+        "scheme": {"type": "string", "default": "haylen-runner", "description": "The URL scheme of the links that open the app, such as \"haylen-runner://open/url/...\"."}
+    },
+    "contributions": [
+        {"type": "urlScheme", "platforms": ["ios", "catalyst", "tvos", "visionos", "macos", "android", "windows", "linux"], "scheme": "${scheme}"}
+    ]
+}

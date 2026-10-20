@@ -1,0 +1,10 @@
+# The packages of the app.
+/dist/
+# The signing keys of Android release builds with their passwords, which "haylen app sign" writes.
+platform/android/keystore/
+# Files of Finder and of the editors.
+.DS_Store
+.idea/
+.vscode/
+# The bytecode that Python writes next to the tools and their tests.
+__pycache__/

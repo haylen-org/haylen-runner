@@ -1,0 +1,8 @@
+{
+    "name": "Haylen Probe",
+    "identifier": "com.haylen.app.probe",
+    "version": "1.0.0",
+    "orientation": "any",
+    "window": {"width": 640, "height": 400},
+    "splash": {"logo": "logo.svg", "background": "#FF20304A"}
+}

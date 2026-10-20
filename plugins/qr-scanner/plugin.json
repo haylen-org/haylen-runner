@@ -1,0 +1,27 @@
+{
+    "contract": 201,
+    "id": "qr-scanner",
+    "name": "QR Scanner",
+    "version": "0.0.1",
+    "description": "Reads the text of a QR code with the camera of the device.",
+    "platforms": ["ios", "catalyst", "tvos", "visionos", "macos", "android", "web", "windows", "linux"],
+    "parts": {
+        "lua": {},
+        "apple": {"platforms": ["ios", "catalyst"], "class": "QrScannerPlugin", "sources": "apple"},
+        "android": {"module": "android", "class": "com.haylen.plugins.qrscanner.QrScannerPlugin"}
+    },
+    "dependencies": {"permissions": "1.0"},
+    "permissions": ["camera"],
+    "parameters": {
+        "cameraUsage": {
+            "type": "string",
+            "platforms": ["ios", "catalyst"],
+            "default": "Haylen Runner reads the address of an app from a QR code.",
+            "description": "Text of the camera permission prompt on Apple platforms."
+        }
+    },
+    "contributions": [
+        {"type": "apple.framework", "platforms": ["ios", "catalyst"], "name": "AVFoundation.framework"},
+        {"type": "apple.infoPlist", "platforms": ["ios", "catalyst"], "values": {"NSCameraUsageDescription": "${cameraUsage}"}}
+    ]
+}
