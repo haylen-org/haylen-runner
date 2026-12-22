@@ -51,4 +51,4 @@ Use the CLI from the current Haylen checkout. Rebuild when the installed SDK rev
 
 - Keep the project version at `0.0.1` until the owner releases `1.0.0`. The Runner displays the engine version reported by the SDK that built it.
 - Build outputs, local fixtures, signing keys, screenshots and other temporary evidence stay out of Git.
-- Check the staged files and the platform results before updating the sole `main` commit. The commit subject is `feature: add haylen runner`, with no body or trailer. The repository has no tag or release.
+- Check the staged files and the platform results before each commit. Every change is a commit pushed to `main`, whose subject may be the same generic sentence each time, such as `feature: add haylen runner`, with no body or trailer. The repository has no tag or release.
