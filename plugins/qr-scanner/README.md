@@ -1,6 +1,6 @@
 # QR Scanner
 
-A Haylen plugin that reads the text of a QR code with the camera of the device. iPhone, iPad and Mac Catalyst apps read the code through AVFoundation, and Android devices through the code scanner of Google Play services, which brings its own screen and needs no camera permission of the app. TVs, desktops and browsers have no scanner, so `available()` returns `false` there. The plugin owns the permission `camera`, which the app reads and asks for with `permissions.state('camera')` and `permissions.request('camera')` of the Permissions plugin.
+A Haylen plugin that reads the text of a QR code with the camera of the device. iPhone, iPad and Mac Catalyst apps read the code through AVFoundation, and Android devices through the code scanner of Google Play services, which brings its own screen and needs no camera permission of the app. TVs, desktops and browsers have no scanner, so `available()` returns `false` there. The plugin owns the permission `camera`, which the app reads and asks for with `systemPermissions.state('camera')` and `systemPermissions.request('camera')` of the System Permissions plugin.
 
 ## Platforms
 

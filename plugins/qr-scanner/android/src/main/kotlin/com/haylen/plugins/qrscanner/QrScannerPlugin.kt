@@ -3,8 +3,8 @@ package com.haylen.plugins.qrscanner
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
 import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
-import com.haylen.plugins.permissions.Permission
-import com.haylen.plugins.permissions.Permissions
+import com.haylen.plugins.systempermissions.Permission
+import com.haylen.plugins.systempermissions.Permissions
 import dev.haylen.plugin.HaylenFailure
 import dev.haylen.plugin.HaylenPlugin
 import dev.haylen.plugin.HaylenPluginContext

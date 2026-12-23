@@ -10,7 +10,7 @@
         "apple": {"platforms": ["ios", "catalyst"], "class": "QrScannerPlugin", "sources": "apple"},
         "android": {"module": "android", "class": "com.haylen.plugins.qrscanner.QrScannerPlugin"}
     },
-    "dependencies": {"permissions": "1.0"},
+    "dependencies": {"system-permissions": "1.0"},
     "permissions": ["camera"],
     "parameters": {
         "cameraUsage": {

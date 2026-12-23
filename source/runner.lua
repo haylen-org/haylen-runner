@@ -1,4 +1,3 @@
-local dialogs = require('dialogs')
 local events = require('haylen.events')
 local haylen = require('haylen')
 local system = require('haylen.system')
@@ -10,8 +9,9 @@ local Home = require('screens.home')
 local Projects = require('projects')
 local Recent = require('screens.history')
 local Style = require('style')
-local links = require('links')
+local externalLinks = require('external-links')
 local scanner = require('qr-scanner')
+local systemDialogs = require('system-dialogs')
 
 local Runner = {}
 Runner.__index = Runner
@@ -281,9 +281,9 @@ function Runner:pick(kind)
 
     local picked
     if kind == 'zip' then
-        picked = dialogs.openFiles({title = 'Open project ZIP', filters = {{name = 'Haylen project ZIP', extensions = {'zip'}}}})
+        picked = systemDialogs.openFiles({title = 'Open project ZIP', filters = {{name = 'Haylen project ZIP', extensions = {'zip'}}}})
     else
-        picked = dialogs.openFolder({title = 'Open project folder'})
+        picked = systemDialogs.openFolder({title = 'Open project folder'})
     end
 
     self:work(self.home, function()
@@ -306,7 +306,7 @@ function Runner:openPrivacy(page)
         return
     end
 
-    local request = links.open(Runner.kPrivacy)
+    local request = externalLinks.open(Runner.kPrivacy)
     self:work(page, function()
         local _, message = request:await()
 

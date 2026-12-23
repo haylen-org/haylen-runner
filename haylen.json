@@ -26,15 +26,15 @@
         "background": "#FF0D1017"
     },
     "plugins": {
-        "dialogs": {
+        "system-dialogs": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
             "ref": "main",
-            "path": "dialogs"
+            "path": "system-dialogs"
         },
-        "permissions": {
+        "system-permissions": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
             "ref": "main",
-            "path": "permissions"
+            "path": "system-permissions"
         },
         "local-network": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
@@ -54,10 +54,10 @@
                 "scheme": "haylen-runner"
             }
         },
-        "links": {
+        "external-links": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
             "ref": "main",
-            "path": "links"
+            "path": "external-links"
         }
     },
     "platforms": {

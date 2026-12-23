@@ -1,25 +1,25 @@
 {
     "version": 1,
     "plugins": {
-        "dialogs": {
+        "external-links": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
             "ref": "main",
-            "commit": "03f11e0cae1fce4216541ddbd464c5f9aa19ef50"
-        },
-        "links": {
-            "git": "https://github.com/haylen-org/haylen-plugins.git",
-            "ref": "main",
-            "commit": "03f11e0cae1fce4216541ddbd464c5f9aa19ef50"
+            "commit": "51d206c7c34959cbb412ff33ed26cb5a84b885fa"
         },
         "local-network": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
             "ref": "main",
-            "commit": "03f11e0cae1fce4216541ddbd464c5f9aa19ef50"
+            "commit": "51d206c7c34959cbb412ff33ed26cb5a84b885fa"
         },
-        "permissions": {
+        "system-dialogs": {
             "git": "https://github.com/haylen-org/haylen-plugins.git",
             "ref": "main",
-            "commit": "03f11e0cae1fce4216541ddbd464c5f9aa19ef50"
+            "commit": "51d206c7c34959cbb412ff33ed26cb5a84b885fa"
+        },
+        "system-permissions": {
+            "git": "https://github.com/haylen-org/haylen-plugins.git",
+            "ref": "main",
+            "commit": "51d206c7c34959cbb412ff33ed26cb5a84b885fa"
         }
     }
 }

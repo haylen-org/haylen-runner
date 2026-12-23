@@ -163,7 +163,7 @@ git clone https://github.com/haylen-org/haylen-runner.git
 cd haylen-runner
 ```
 
-The CLI builds the SDK for the current Haylen revision when it needs it. It also fetches Dialogs, Permissions, Local Network and Links from the branch `main` of the Haylen Plugins repository at the commit that `haylen.lock` records, which `haylen plugin update` moves to the latest commit of the branch. Use `haylen doctor --target <target>` to inspect the toolchain. The Release configuration ships the runner as its protected release, with keys that Haylen creates for the runner in your configuration folder the first time.
+The CLI builds the SDK for the current Haylen revision when it needs it. It also fetches System Dialogs, System Permissions, Local Network and External Links from the branch `main` of the Haylen Plugins repository at the commit that `haylen.lock` records, which `haylen plugin update` moves to the latest commit of the branch. Use `haylen doctor --target <target>` to inspect the toolchain. The Release configuration ships the runner as its protected release, with keys that Haylen creates for the runner in your configuration folder the first time.
 
 ### iPhone and iPad
 

@@ -25,8 +25,8 @@ This guide applies to every change. Follow Haylen's documented Lua and plugin AP
 
 ## Plugins and platform setup
 
-- `plugins/qr-scanner` provides the scanner on iOS, iPadOS, Catalyst and Android, and owns the permission `camera` through the Permissions plugin. Android uses Google Play services, which needs no permission. `plugins/url-scheme` registers the Runner scheme through the `urlScheme` contribution of the core and supplies web hash links from its web module.
-- The Haylen Plugins repository supplies Dialogs, Permissions, Local Network and Links. Links opens the published privacy policy from the version footer on platforms with a web browser. Their Git references name the branch `main`, and `haylen.lock` pins its commit for reproducible builds, which `haylen plugin update` moves. Dialogs uses the selected path on desktop, document pickers on Apple platforms, the Storage Access Framework on Android and file inputs in browsers.
+- `plugins/qr-scanner` provides the scanner on iOS, iPadOS, Catalyst and Android, and owns the permission `camera` through the System Permissions plugin. Android uses Google Play services, which needs no permission. `plugins/url-scheme` registers the Runner scheme through the `urlScheme` contribution of the core and supplies web hash links from its web module.
+- The Haylen Plugins repository supplies System Dialogs, System Permissions, Local Network and External Links. External Links opens the published privacy policy from the version footer on platforms with a web browser. Their Git references name the branch `main`, and `haylen.lock` pins its commit for reproducible builds, which `haylen plugin update` moves. System Dialogs uses the selected path on desktop, document pickers on Apple platforms, the Storage Access Framework on Android and file inputs in browsers.
 - App settings live in `haylen.json`. The project uses the current Lua template editor conventions. Its native integrations live in plugins. Build tools generate platform projects. Do not edit generated output. Android permits HTTP for development servers. Apple settings allow local networking.
 
 ## Verification
